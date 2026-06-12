@@ -1,0 +1,13 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Tesla Auth Callback</title>
+<style>body{font-family:system-ui,sans-serif;max-width:640px;margin:48px auto;padding:0 16px}
+code,textarea{font-family:ui-monospace,monospace}textarea{width:100%;height:90px;font-size:13px}
+.k{color:#555}h2{margin-bottom:4px}</style></head><body>
+<h2>Tesla Fleet — authorization code</h2>
+<p class="k">Copy the <b>full URL</b> from your browser's address bar and paste it back to Claude, or copy just the code below.</p>
+<p><span class="k">code:</span><br><textarea id="c" readonly onclick="this.select()"></textarea></p>
+<p><span class="k">full callback URL:</span><br><textarea id="u" readonly onclick="this.select()"></textarea></p>
+<script>
+var p=new URLSearchParams(location.search);
+document.getElementById('c').value=p.get('code')||'(no code in URL)';
+document.getElementById('u').value=location.href;
+</script></body></html>
